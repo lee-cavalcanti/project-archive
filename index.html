@@ -6,13 +6,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080a09">
+  <meta name="color-scheme" content="dark">
 
-  <meta name="description" content="A curated archive of client projects, independent work and creative collaborations by Lee Cavalcanti.">
+  <meta
+    name="description"
+    content="N9 / Project Archive — Selected client projects, independent concepts, experimental work and creative collaborations by Lee Cavalcanti."
+  >
 
   <meta name="author" content="Lee Cavalcanti">
   <meta name="robots" content="index, follow">
 
-  <title>PROJECT ARCHIVE — Lee Cavalcanti</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="N9 / PROJECT ARCHIVE — Lee Cavalcanti">
+  <meta
+    property="og:description"
+    content="A curated archive of digital projects, visual identities and creative work by Lee Cavalcanti."
+  >
+  <meta property="og:url" content="https://lee-cavalcanti.github.io/project-archive/">
+
+  <title>N9 / PROJECT ARCHIVE — Lee Cavalcanti</title>
 
   <style>
     :root {
@@ -36,6 +48,7 @@
 
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 30px;
     }
 
     body {
@@ -122,7 +135,7 @@
     }
 
     .hero-description {
-      max-width: 520px;
+      max-width: 560px;
       color: var(--muted);
       font-size: 15px;
     }
@@ -187,9 +200,7 @@
       grid-template-columns: minmax(0, 1fr) auto;
       align-items: center;
       gap: 30px;
-
       padding: 30px;
-
       border: 1px solid var(--border);
       background: var(--surface);
 
@@ -203,6 +214,11 @@
       background: var(--surface-hover);
       border-color: var(--green);
       transform: translateY(-3px);
+    }
+
+    .project-card:focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: 4px;
     }
 
     .project-index {
@@ -220,7 +236,7 @@
     }
 
     .project-description {
-      max-width: 520px;
+      max-width: 560px;
       color: var(--muted);
       font-size: 13px;
     }
@@ -260,7 +276,6 @@
       margin-top: 25px;
       padding-top: 25px;
       border-top: 1px solid var(--border);
-
       color: var(--muted);
       font-family: var(--mono);
       font-size: 11px;
@@ -278,13 +293,20 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 20px;
-
       color: var(--muted);
       font-family: var(--mono);
       font-size: 10px;
     }
 
     .footer-content span {
+      color: var(--green);
+    }
+
+    .footer-link {
+      transition: color 0.2s ease;
+    }
+
+    .footer-link:hover {
       color: var(--green);
     }
 
@@ -369,7 +391,7 @@
   <header>
     <div class="container nav">
 
-      <a href="#" class="brand" aria-label="N9 Project Archive home">
+      <a href="#top" class="brand" aria-label="N9 Project Archive home">
         N9 <span>/</span> PROJECT ARCHIVE
       </a>
 
@@ -380,7 +402,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="top">
 
     <!-- INTRODUCTION -->
 
@@ -397,9 +419,9 @@
         </h1>
 
         <p class="hero-description">
-          A curated archive of client projects, independent work
-          and creative collaborations. Design, technology and
-          visual communication by Lee Cavalcanti.
+          A curated archive of client projects, independent concepts,
+          experimental work and creative collaborations.
+          Design, technology and visual communication by Lee Cavalcanti.
         </p>
 
         <div class="metadata">
@@ -438,8 +460,8 @@
 
           <h2>01 / SELECTED PROJECTS</h2>
 
-          <span class="section-count" id="project-count">
-            02 PROJECTS
+          <span class="section-count" id="project-count" aria-live="polite">
+            05 PROJECTS
           </span>
 
         </div>
@@ -453,7 +475,7 @@
             target="_blank"
             rel="noopener noreferrer"
             class="project-card"
-            aria-label="View PRODUZAÊ website project"
+            aria-label="Visit PRODUZAÊ institutional website"
           >
 
             <div>
@@ -465,9 +487,10 @@
               <h3>PRODUZAÊ</h3>
 
               <p class="project-description">
-                Custom website design and front-end development
-                for a creative production company. Developed
-                from scratch with HTML, CSS and JavaScript.
+                Institutional website design and front-end development
+                for a creative production company working across
+                audiovisual media, animation, communication, culture
+                and education.
               </p>
 
               <div class="project-tags">
@@ -480,7 +503,7 @@
             </div>
 
             <div class="project-link">
-              VIEW PROJECT <span aria-hidden="true">↗</span>
+              VIEW WEBSITE <span aria-hidden="true">↗</span>
             </div>
 
           </a>
@@ -488,11 +511,11 @@
           <!-- RECORD 002 -->
 
           <a
-            href="https://lee-cavalcanti.github.io/kiri-sound-archive/"
+            href="https://github.com/lee-cavalcanti/kiri-sound-archive"
             target="_blank"
             rel="noopener noreferrer"
             class="project-card"
-            aria-label="View KIRI Sound Archive project"
+            aria-label="Open KIRI Sound Archive repository"
           >
 
             <div>
@@ -504,9 +527,9 @@
               <h3>KIRI — SOUND ARCHIVE</h3>
 
               <p class="project-description">
-                An independent fictional beatmaker identity and
-                digital sound archive inspired by Tokyo's
-                underground music culture and early-2000s
+                An independent website concept for a fictional
+                Tokyo-based beatmaker, exploring early-2000s
+                underground music culture and experimental
                 digital aesthetics.
               </p>
 
@@ -514,14 +537,131 @@
                 <span class="tag">ART DIRECTION</span>
                 <span class="tag">WEB DESIGN</span>
                 <span class="tag">FRONT-END</span>
-                <span class="tag">SOUND ARCHIVE</span>
-                <span class="tag">INDEPENDENT PROJECT</span>
+                <span class="tag">CONCEPT PROJECT</span>
               </div>
 
             </div>
 
             <div class="project-link">
-              VIEW PROJECT <span aria-hidden="true">↗</span>
+              VIEW REPOSITORY <span aria-hidden="true">↗</span>
+            </div>
+
+          </a>
+
+          <!-- RECORD 003 -->
+
+          <a
+            href="https://github.com/lee-cavalcanti/kasumi-fashion-archive"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-card"
+            aria-label="Open KASUMI Fashion Archive repository"
+          >
+
+            <div>
+
+              <p class="project-index">
+                RECORD Nº 003 — 2026
+              </p>
+
+              <h3>KASUMI — FASHION ARCHIVE</h3>
+
+              <p class="project-description">
+                A digital concept for a fictional Tokyo independent
+                fashion house. An experimental AW26 editorial
+                experience inspired by Japanese avant-garde fashion,
+                chrome textures and industrial minimalism.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag">ART DIRECTION</span>
+                <span class="tag">EDITORIAL DESIGN</span>
+                <span class="tag">WEB DESIGN</span>
+                <span class="tag">CONCEPT PROJECT</span>
+              </div>
+
+            </div>
+
+            <div class="project-link">
+              VIEW REPOSITORY <span aria-hidden="true">↗</span>
+            </div>
+
+          </a>
+
+          <!-- RECORD 004 -->
+
+          <a
+            href="https://github.com/lee-cavalcanti/portfolio-vault"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-card"
+            aria-label="Open N9 Private Archive repository"
+          >
+
+            <div>
+
+              <p class="project-index">
+                RECORD Nº 004 — 2026
+              </p>
+
+              <h3>N9 — PRIVATE ARCHIVE</h3>
+
+              <p class="project-description">
+                An experimental interactive portfolio archive
+                featuring a terminal-inspired entrance, draggable
+                interface elements and an interactive project gallery.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag">INTERACTIVE DESIGN</span>
+                <span class="tag">FRONT-END</span>
+                <span class="tag">JAVASCRIPT</span>
+                <span class="tag">EXPERIMENTAL</span>
+              </div>
+
+            </div>
+
+            <div class="project-link">
+              VIEW REPOSITORY <span aria-hidden="true">↗</span>
+            </div>
+
+          </a>
+
+          <!-- RECORD 005 -->
+
+          <a
+            href="https://github.com/lee-cavalcanti/lee-cavalcanti"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-card"
+            aria-label="Open Lee Cavalcanti personal portfolio repository"
+          >
+
+            <div>
+
+              <p class="project-index">
+                RECORD Nº 005 — 2026
+              </p>
+
+              <h3>LEE CAVALCANTI — PERSONAL PORTFOLIO</h3>
+
+              <p class="project-description">
+                Personal portfolio and independent creative practice
+                focused on front-end architecture, graphic and
+                editorial systems, visual arts and brand identity.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag">PERSONAL PORTFOLIO</span>
+                <span class="tag">GRAPHIC DESIGN</span>
+                <span class="tag">FRONT-END</span>
+                <span class="tag">VISUAL ARTS</span>
+              </div>
+
+            </div>
+
+            <div class="project-link">
+              VIEW REPOSITORY <span aria-hidden="true">↗</span>
             </div>
 
           </a>
@@ -551,19 +691,35 @@
         <span>INDEPENDENTLY</span>
       </div>
 
+      <div>
+        <a
+          class="footer-link"
+          href="https://github.com/lee-cavalcanti"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GITHUB ↗
+        </a>
+      </div>
+
     </div>
   </footer>
 
   <!-- PROJECT COUNTER -->
 
   <script>
-    const projectCards = document.querySelectorAll(".project-card");
-    const projectCount = document.getElementById("project-count");
+    (() => {
+      const projectCards = document.querySelectorAll(".project-card");
+      const projectCount = document.getElementById("project-count");
 
-    const total = String(projectCards.length).padStart(2, "0");
+      if (!projectCount) return;
 
-    projectCount.textContent =
-      `${total} ${projectCards.length === 1 ? "PROJECT" : "PROJECTS"}`;
+      const total = projectCards.length;
+      const formattedTotal = String(total).padStart(2, "0");
+
+      projectCount.textContent =
+        `${formattedTotal} ${total === 1 ? "PROJECT" : "PROJECTS"}`;
+    })();
   </script>
 
 </body>
